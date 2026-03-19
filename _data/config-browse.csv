@@ -1,7 +1,15 @@
 field,display_name,btn,hidden,sort_name,facet_name
-date,Date,,,Date Created
-description,,,true,
-creator,Order,true,,Order
-subject,Feature,true,,Feature
-location,,,,,Location Depicted
-identifier,,,true,Identifier
+dress,Dress,,,,Dress
+belt,Belt,,,,Belt
+cape,Cape,,,,Cape
+apron_or_scapular,Apron or Scapular,,,,Apron or Scapular
+coif,Coif,,,,Coif
+other_headwear,Other Headwear,,,,Other Headwear
+bandeau,Bandeau,,,,Bandeau
+veil,Veil,,,,Veil
+neckwear,Neckwear,,,,Neckwear
+cross,Cross,,,,Cross
+rosary,Rosary,,,,Rosary
+ring,Ring,,,,Ring
+accessories,Accessories,,,,Accessories
+creator, Order,,,,Order
